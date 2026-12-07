@@ -1,0 +1,26 @@
+#FOR ALL POSITIVE INTEGERS
+Enter the size of the array (between 2 and 100): 7
+Enter the elements of the array: 24 36 78 90 65 79 43
+Maximum: 90
+Minimum: 24
+Mean: 59.29
+Odd-indexed elements: [36 90 79]
+Array after adding 5: [29 41 83 95 70 84 48]
+
+#FOR NEGATIVE INTEGERS AND ZERO
+Enter the size of the array (between 2 and 100): 6
+Enter the elements of the array: -10 0 15 -5 20 10
+Maximum: 20
+Minimum: -10
+Mean: 5.00
+Odd-indexed elements: [ 0 -5 10]
+Array after adding 5: [-5  5 20  0 25 15]
+
+#FOR REPEATED NUMBERS
+Enter the size of the array (between 2 and 100): 5
+Enter the elements of the array: 7 7 7 7 7
+Maximum: 7
+Minimum: 7
+Mean: 7.00
+Odd-indexed elements: [7 7]
+Array after adding 5: [12 12 12 12 12]
