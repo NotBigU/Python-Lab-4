@@ -1,0 +1,13 @@
+# Python Lab 4 - Required Libraries
+
+# Numerical computations and array operations
+numpy
+
+# Data analysis, filtering and CSV handling
+pandas
+
+# Data visualization and line charts
+matplotlib
+
+# Statistical visualization and bar charts
+seaborn
