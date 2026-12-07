@@ -1,0 +1,36 @@
+#TEST CASE 1 - REPEATED PRODUCT NAMES
+Enter the number of records: 5
+Enter product, category, quantity and price: Laptop Electronics 2 50000 
+Enter product, category, quantity and price: Mouse Electronics 5 500
+Enter product, category, quantity and price: Chair Furniture 3 2000
+Enter product, category, quantity and price: Laptop Electronics 1 50000
+Enter product, category, quantity and price: Desk Furniture 2 4000
+Total Revenue: 166500.00
+Top Product: Laptop 150000.00
+Category-wise Revenue:
+Electronics: 152500.00
+Furniture: 14000.00
+
+#TEST CASE 2 - TIED PRODUCT REVENUE 
+Enter the number of records: 4
+Enter product, category, quantity and price: Pen Stationery 10 20
+Enter product, category, quantity and price: Book Stationery 2 100
+Enter product, category, quantity and price: Bottle Accessories 1 150
+Enter product, category, quantity and price: Bag Accessories 1 100
+Total Revenue: 650.00
+Top Product: Book 200.00
+Category-wise Revenue:
+Accessories: 250.00
+Stationery: 400.00
+
+#TEST CASE 3 - DECIMAL PRICES AND ZERO REVENUE 
+Enter the number of records: 4
+Enter product, category, quantity and price: Apple Fruits 5 12.50
+Enter product, category, quantity and price: Banana Fruits 10 5.25
+Enter product, category, quantity and price: Milk Dairy 2 30.50
+Enter product, category, quantity and price: Sample Dairy 1 0
+Total Revenue: 176.00
+Top Product: Apple 62.50
+Category-wise Revenue:
+Dairy: 61.00
+Fruits: 115.00
