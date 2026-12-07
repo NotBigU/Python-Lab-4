@@ -1,0 +1,30 @@
+#TEST CASE 1 - NORMAL STUDENT RECORDS
+Enter the number of students: 4
+Enter name, three marks and attendance: Asha 80 70 90 85
+Enter name, three marks and attendance: Ravi 35 60 70 90
+Enter name, three marks and attendance: Meera 90 95 85 95
+Enter name, three marks and attendance: Aman 60 70 80 80
+Class Average: 73.75
+Topper: Meera 90.00
+Passed Students: 3
+Failed Students: Ravi
+
+#TEST CASE 2 - TIE AND ALL STUDENTS PASS 
+Enter the number of students: 3
+Enter name, three marks and attendance: Ravi 90 80 70 90
+Enter name, three marks and attendance: Asha 80 80 80 85
+Enter name, three marks and attendance: Meers 60 70 80 80
+Class Average: 76.67
+Topper: Ravi 80.00
+Passed Students: 3
+Failed Students: None
+
+#TEST CASE 3 - FAILURE DUE TO ATTENDANCE 
+Enter the number of students: 3
+Enter name, three marks and attendance: Asha 90 90 90 70
+Enter name, three marks and attendance: Ravi 40 40 40 75
+Enter name, three marks and attendance: Meera 80 70 90 85
+Class Average: 70.00
+Topper: Asha 90.00
+Passed Students: 2
+Failed Students: Asha
