@@ -1,0 +1,31 @@
+#TEST CASE 1 - ELIGIBLE STUDENTS
+Enter the number of students: 4
+Enter name, marks and attendance: Asha 80 90
+Enter name, marks and attendance: Ravi 50 85
+Enter name, marks and attendance: Meera 95 80
+Enter name, marks and attendance: Rohan 90 70
+ Name  Marks  Attendance
+Meera     95        80.0
+ Asha     80        90.0
+Total Eligible Students: 2
+
+#TEST CASE 2 - NO ELIGIBLE STUDENTS
+Enter the number of students: 3
+Enter name, marks and attendance: Asha 50 90
+Enter name, marks and attendance: Ravi 80 60
+Enter name, marks and attendance: Meera 40 50
+No Eligible Students
+Total Eligible Students: 0
+
+#TEST CASE 3 - TIED MARKS 
+Enter the number of students: 4
+Enter name, marks and attendance: Ravi 85 90
+Enter name, marks and attendance: Asha 85 80
+Enter name, marks and attendance: Meera 95 90
+Enter name, marks and attendance: Rohan 85 75
+ Name  Marks  Attendance
+Meera     95        90.0
+ Asha     85        80.0
+ Ravi     85        90.0
+Rohan     85        75.0
+Total Eligible Students: 4
