@@ -1,0 +1,34 @@
+#TEST CASE 1 - MULTIPLE MISSING VALUES
+Enter categiry and valur: A 10
+Enter category and value: A 20
+Enter category and value: A NA
+Enter category and value: B 40
+Enter category and value: B 60
+Enter category and value: B NA
+Missing Values Filled: 2
+A: 15.00
+B: 50.00
+
+#TEST CASE 2 - NO MISSING VALUES
+Enter the number of records: 4
+Enter category and value: Science 80 
+Enter category and value: Math 60
+Enter category and value: Science 90
+Enter category and value: Math 100
+Missing Values Filled: 0
+Math: 80.00
+Science: 85.00
+
+#TEST CASE 3 - MULTIPLE CATEGORIES AND DECIMAL VALUES
+Enter the number of records: 7
+Enter category and value: C 12.5
+Enter category and value: A 10
+Enter category and value: B 30
+Enter category and value: C NA
+Enter category and value: A 20
+Enter category and value: B NA
+Enter category and value: A NA
+Missing Values Filled: 3
+A: 15.00
+B: 30.00
+C: 12.50
