@@ -1,4 +1,5 @@
 import pandas as pd
+from pathlib import Path
 
 n = int(input("Enter the number of records: "))
 records = []
@@ -32,4 +33,4 @@ for category, average in averages.items():
     print(f"{category}: {average:.2f}")
 
 # Save cleaned data
-df.to_csv("cleaned_data.csv", index=False)
+df.to_csv(Path(__file__).parent / "cleaned_data.csv", index=False)
