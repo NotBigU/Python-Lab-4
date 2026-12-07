@@ -1,0 +1,27 @@
+#TEST CASE 1 - NORMAL SALES
+Enter the number of records: 5
+Enter label and sales: Jan 1200
+Enter label and sales: Feb 1800
+Enter label and sales: Mar 1500
+Enter label and sales: Apr 2400
+Enter label and sales: May 2000
+Total Sales: 8900.00
+Highest Sales: Apr 2400.00
+
+#TEST CASE 2 - TIED SALES
+Enter the number of records: 4
+Enter label and sales: A 500
+Enter label and sales: B 900
+Enter label and sales: C 900
+Enter label and sales: D 400
+Total Sales: 2700.00
+Highest Sales: B 900.00
+
+#TEST CASE 3 - ZERO AND DECIMAL VALUES
+Enter the number of records: 4
+Enter label and sales: Mon 0
+Enter label and sales: Tue 250.50
+Enter label and sales: Wed 100.25
+Enter label and sales: Thu 450.75
+Total Sales: 801.50
+Highest Sales: Thu 450.75
